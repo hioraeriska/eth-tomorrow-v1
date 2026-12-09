@@ -7,7 +7,10 @@ exact invalidation price. No network, no randomness, no arguments.
 
 import os
 
-CALL = "Short ETH tomorrow: November CPI at 8:30am ET prints hot, core above +0.2% kills the cut. Invalid above $1,467."
+LEAD_SEGMENT = "Short ETH tomorrow: November CPI at 8:30am ET prints hot, "
+TAIL_SEGMENT = "core above +0.2% kills the cut. Invalid above $1,467."
+
+CALL = LEAD_SEGMENT + TAIL_SEGMENT
 
 
 def main() -> None:
